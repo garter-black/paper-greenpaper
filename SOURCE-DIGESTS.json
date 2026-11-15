@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "project": "paper-greenpaper",
+  "artifact": "index.html",
+  "dist_name": "index.html",
+  "artifact_count": 4,
+  "class": "CAPTURE-ONLY",
+  "class_note": "Captured production bytes for four served paths; no authored source and no build step exist for this page (SOURCE-OF-TRUTH-PLAN.md section 2 criterion 1 fails). This manifest pins the capture and detects drift. It is not evidence of regeneration from source.",
+  "bytes": 563274,
+  "sha256": "6286bd272822b9dc7fc128d42a6d3e0e5edd927276075458b6ba55d11a88f5bb",
+  "cr_bytes": 0,
+  "lf_bytes": 7718,
+  "artifacts": [
+    {
+      "artifact": "index.html",
+      "dist_name": "index.html",
+      "served_path": "/",
+      "bytes": 563274,
+      "sha256": "6286bd272822b9dc7fc128d42a6d3e0e5edd927276075458b6ba55d11a88f5bb",
+      "cr_bytes": 0,
+      "lf_bytes": 7718,
+      "live_status": 200,
+      "live_content_type": "text/html; charset=utf-8"
+    },
+    {
+      "artifact": "robots.txt",
+      "dist_name": "robots.txt",
+      "served_path": "/robots.txt",
+      "bytes": 83,
+      "sha256": "f1bcd58fed6727d47851a90f6be60f7829874000e5a692c0c11602f492b1436f",
+      "cr_bytes": 3,
+      "lf_bytes": 3,
+      "live_status": 200,
+      "live_content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "artifact": "sitemap.xml",
+      "dist_name": "sitemap.xml",
+      "served_path": "/sitemap.xml",
+      "bytes": 230,
+      "sha256": "10fc3be090a3f39440a0beab11fe1ad2531fbb1983b71676db1709dc65b43664",
+      "cr_bytes": 4,
+      "lf_bytes": 4,
+      "live_status": 200,
+      "live_content_type": "application/xml"
+    },
+    {
+      "artifact": "d6f399a1f7f2715dfc87d3827b731a5e.txt",
+      "dist_name": "d6f399a1f7f2715dfc87d3827b731a5e.txt",
+      "served_path": "/d6f399a1f7f2715dfc87d3827b731a5e.txt",
+      "bytes": 32,
+      "sha256": "5c5196bb48ed3edf663ffdffdb93e79e8a733e01b19ae2a508f12ad8a4fa523d",
+      "cr_bytes": 0,
+      "lf_bytes": 0,
+      "live_status": 200,
+      "live_content_type": "text/plain; charset=utf-8"
+    }
+  ],
+  "captured_from": "https://paper-greenpaper.pages.dev/",
+  "capture_verified_utc": "2026-11-15T15:49Z",
+  "timestamps_note": "capture_verified_utc is the write time of the fresh-fetch artifact this pin was taken from (measured file mtime), not an estimate of elapsed work; recipe_added_utc came from a live clock read immediately before the files were written.",
+  "verified_equal": {
+    "working_tree": true,
+    "git_blob": true,
+    "live_pages_dev": true
+  },
+  "host_note": "paper-greenpaper.pages.dev is the recorded source of truth. The two custom hosts (greenpaper.black.gallery, greenpaper.black.industries) serve the same page plus an edge-injected layer that exists in no local tree: an ElevenLabs convai widget and /_pbi/player.js, measured at +930 B. Deploying this repo to a custom domain would silently remove the voice agent, so the pin is the pages.dev origin and is not claimed to reproduce the custom-host bytes.",
+  "eol_note": "MIXED BY ARTIFACT, each measured on a forced checkout of the pre-recipe parent, never computed from the LF count: index.html is PURE LF (0 CR, 7718 LF) and a fresh clone on this machine inflates it by exactly +7718 B without the guard, so .gitattributes (* -text) is LOAD-BEARING for it. robots.txt (3 CR), sitemap.xml (4 CR) and the 32-byte verification file are already CRLF or newline-free and measure a +0 B delta in the same control, so the guard is PREVENTATIVE for those three.",
+  "network_verifier": "verify.py (live byte comparison); build.py is the offline equivalent.",
+  "decision_record": "D:/HecateGithub/PBIWebsites/decisions/paper-greenpaper.md",
+  "recipe_added_utc": "2026-11-15T15:50Z"
+}
